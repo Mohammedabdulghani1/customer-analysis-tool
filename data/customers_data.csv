@@ -1,0 +1,16 @@
+CustomerID,Name,Age,Gender,Email,Phone,Company,Industry,JobTitle,City,Country,SubscriptionDate,SubscriptionTier,MonthlyRevenue,ChurnRisk,LastPurchaseDate,TotalSpending,AvgPurchaseValue,ComplaintsLastYear
+C1001,Ahmed Al-Mansoori,35,Male,a.al-mansoori@example.com,+966501234567,Back-Hendrix,Technology,IT Manager,Riyadh,Saudi Arabia,2022-03-15,Premium,750,Low,2023-05-20,18500,925,0
+C1002,Sara Abdullah,29,Female,s.abdullah@example.com,+971501234568,Browning-Simon,Finance,Financial Analyst,Dubai,UAE,2021-11-22,Basic,350,High,2023-01-15,4200,300,3
+C1003,Mohammed Khan,42,Male,m.khan@example.com,+966501234569,Sanford Giles,Healthcare,Doctor,Jeddah,Saudi Arabia,2020-09-10,Enterprise,1200,Medium,2023-06-10,28800,1200,1
+C1004,Fatima Mahmoud,31,Female,f.mahmoud@example.com,+201001234570,Dominguez Ltd,Retail,Store Manager,Cairo,Egypt,2023-01-05,Standard,500,Medium,2023-07-05,3000,500,0
+C1005,Ali Hassan,28,Male,a.hassan@example.com,+965501234571,Martin Andrade,Education,Teacher,Kuwait City,Kuwait,2022-07-18,Basic,250,High,2022-12-20,1500,250,2
+C1006,Noor Al-Sayed,45,Female,n.alsayed@example.com,+973501234572,Murillo-Perry,Technology,CTO,Manama,Bahrain,2019-05-12,Enterprise,2000,Low,2023-07-15,48000,1600,0
+C1007,Khalid Omar,39,Male,k.omar@example.com,+968501234573,Rasmussen Group,Manufacturing,Operations Manager,Muscat,Oman,2021-02-28,Premium,800,Low,2023-06-28,19200,800,1
+C1008,Layla Ibrahim,27,Female,l.ibrahim@example.com,+974501234574,Vega-Gentry,Telecom,Marketing Specialist,Doha,Qatar,2022-09-03,Standard,450,Medium,2023-05-10,5400,450,0
+C1009,Youssef Farid,33,Male,y.farid@example.com,+212501234575,Simon LLC,Real Estate,Sales Manager,Casablanca,Morocco,2022-12-10,Premium,700,Low,2023-07-01,8400,700,0
+C1010,Amira Taha,36,Female,a.taha@example.com,+201001234576,Steele Group,Healthcare,Nurse,Alexandria,Egypt,2021-08-17,Basic,300,High,2022-11-15,3600,300,4
+C1011,Faisal Al-Ghamdi,41,Male,f.alghamdi@example.com,+966501234577,Back-Hendrix,Technology,Senior Developer,Riyadh,Saudi Arabia,2020-06-22,Enterprise,1500,Low,2023-07-12,36000,1500,0
+C1012,Huda Salem,30,Female,h.salem@example.com,+971501234578,Browning-Simon,Finance,Accountant,Abu Dhabi,UAE,2022-04-05,Standard,550,Medium,2023-04-28,6600,550,1
+C1013,Omar Rashid,44,Male,o.rashid@example.com,+968501234579,Sanford Giles,Healthcare,Surgeon,Muscat,Oman,2019-11-30,Premium,850,Low,2023-07-10,20400,850,0
+C1014,Mona Abdelaziz,32,Female,m.abdelaziz@example.com,+201001234580,Dominguez Ltd,Retail,Sales Associate,Cairo,Egypt,2023-02-14,Basic,280,High,2023-03-10,840,280,2
+C1015,Waleed Nasr,37,Male,w.nasr@example.com,+965501234581,Martin Andrade,Education,Professor,Kuwait City,Kuwait,2021-10-08,Enterprise,1100,Medium,2023-05-25,26400,1100,1
